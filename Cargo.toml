@@ -1,0 +1,8 @@
+[package]
+name = "winmac"
+version = "0.1.0"
+edition = "2024"
+description = "A small Wine and SteamCMD wrapper for playing Windows games on macOS."
+license = "MIT"
+
+[dependencies]
